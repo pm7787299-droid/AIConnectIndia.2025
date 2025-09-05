@@ -1,0 +1,1104 @@
+/* 🔹 General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+      
+   
+}
+
+
+/* 🔹 Header Styling */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #ffffff;
+    background: linear-gradient(to right, #a76787, #8663ab, #608899);
+    background: linear-gradient(to right, #ebb7d1, #b18bd9, #84b3c7); 
+     
+}
+
+/* 🔹 Logo */
+.logo img {
+    height: 50px;
+}
+
+/* 🔹 Navigation Styling */
+nav {
+    display: flex;
+    align-items: center;
+}
+
+/* 🔹 Navigation Menu */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    position: relative;
+}
+
+nav ul li a {
+    text-decoration: none;
+    
+    padding: 10px 15px;
+    display: block;
+    
+    color: #000000;
+    
+    border-radius: 5px;
+}
+
+/* 🔹 Dropdown Menu */
+nav ul li ul.dropdown {
+    display: none;
+    position: absolute;
+    top: 80%;
+    left: 0;
+    background-color: #ebb7d1;
+    list-style: none;
+    width: 180px;
+    border-radius: 5px;
+}
+
+nav ul li ul.dropdown li {
+    width: 100%;
+}
+
+nav ul li ul.dropdown li a {
+    display: block;
+    padding: 6px;
+   
+    color: #044123;
+    text-align: left;
+    border-radius: 0;
+}
+
+/* 🔹 Show Dropdown on Hover (Desktop) */
+nav ul li:hover ul.dropdown {
+    display: block;
+}
+
+/* 🔹 Buttons */
+.nav-buttons-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+nav ul li {
+    position: relative; /* Ensure the dropdown is positioned relative to the parent */
+}
+
+nav ul li ul.dropdown {
+    display: none;
+    position: absolute;
+    top: 100%; /* Adjusted to eliminate gaps */
+    left: 0;
+    background-color: #ffffff;
+    background: linear-gradient(to right, #ebb7d1, #b18bd9, #84b3c7); 
+    
+    list-style: none;
+    width: 180px;
+    border-radius: 5px;
+    z-index: 1000; /* Ensure it stays above other elements */
+}
+
+nav ul li ul.dropdown li {
+    width: 100%;
+}
+
+nav ul li ul.dropdown li a {
+    display: block;
+    padding: 8px 10px;
+    color: #000000;
+    text-align: left;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li ul.dropdown li a:hover {
+    background: linear-gradient(to right, #ebb7d1, #b18bd9, #84b3c7); 
+    color: #e1e3f7;
+    font-weight: bold;
+    
+}
+
+/* 🔹 Show Dropdown on Hover (Desktop) */
+nav ul li:hover ul.dropdown {
+    display: block;
+}
+
+
+.nav-buttons {
+    background: linear-gradient(135deg, #002F9E, #001F8B); /* Gradient Blue */
+    color: #FFFFFF; /* White text */
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px; /* Softer corners */
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-decoration: none;
+}
+
+.nav-buttons:hover{
+    background: linear-gradient(135deg, #001F8B, #000C66);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* 🔹 Hamburger Menu */
+.menu {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    background-color: #111111;
+    width:100px;
+}
+
+.menu-line {
+    width: 30px;
+    height: 4px;
+    background-color: white;
+    border-radius: 2px;
+}
+@media (max-width:456){
+    .dropdown{
+        width: 20px;
+    }
+}
+
+/* 🔹 Responsive Styles */
+@media (max-width: 941px) {
+    /* Hide default nav */
+    nav {
+        display: none;
+        flex-direction: column;
+        background: #ffffff;
+        width: 100%;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        margin-top: 60px;
+        z-index: 1000;
+        padding: 10px 0;
+    }
+
+    /* Show nav when active */
+    nav.active {
+        display: flex;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+        text-align: center;
+    }
+
+    nav ul li {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav ul li ul.dropdown {
+        
+        
+        display: none;
+        width: 60%;
+        background-color: linear-gradient(to right, #ebb7d1, #b18bd9, #84b3c7);
+        
+        text-align: center;
+        width:250px;
+        
+        
+    }
+
+    nav ul li ul.dropdown.active {
+        display: block;
+    }
+.dropdown{
+    text-align: center;
+    margin-left: 20%;
+    width: 50px;
+    background: linear-gradient(to right, #ebb7d1, #b18bd9, #84b3c7); 
+
+    
+}
+
+
+    .nav-buttons-container {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    /* Show hamburger menu */
+    .menu {
+        display: flex;
+        padding:40px
+    }
+
+    nav ul li:hover ul.dropdown {
+        display: block;
+    }
+    
+}
+
+
+/* 🔹 General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* 🔹 Background Video */
+.bg {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.bg-vid {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.3;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    background: linear-gradient(to right, #ebb7d1, #b18bd9, #84b3c7);
+}
+
+/* 🔹 Overlay Text */
+.overlay-text,
+.overlay-text1,
+.overlay-text2 {
+    position: relative;
+    width: 100%;
+    text-align: center;
+    z-index: 10;
+    padding: 10px 20px;
+}
+
+.overlay-text {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #1b0245;
+    margin-bottom: 10px;
+}
+
+.overlay-text1 {
+    font-size: 1.5rem;
+    color: #18033b;
+    margin-bottom: 20px;
+}
+
+/* 🔹 Register & Exhibit Buttons */
+.overlay-text2 .nav-buttons {
+    margin: 10px;
+    padding: 12px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    background: #2a046a;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+/* 🔹 Countdown Timer */
+.countdown-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.countdown-box {
+    text-align: center;
+    background: #d5cfff;
+    padding: 15px;
+    border-radius: 8px;
+    color: rgb(32, 2, 114);
+    width: 80px;
+}
+
+.countdown-box span {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* 🔹 Responsive Design */
+@media (max-width: 1024px) {
+    .overlay-text {
+        font-size: 2rem;
+        font-size: 1.2rem;
+       
+        white-space: nowrap;
+    }
+
+    .overlay-text1 {
+        font-size: 1.5rem;
+    }
+
+    .overlay-text2 .nav-buttons {
+        font-size: 16px;
+        padding: 10px 18px;
+    }
+
+    .countdown-box {
+        width: 70px;
+        padding: 8px;
+    }
+
+    .countdown-container{
+        flex-wrap: nowrap;
+    }
+}
+
+@media (max-width: 768px) {
+    .overlay-text {
+        font-size: 1rem;
+        font-size: 1.3rem;
+        
+        white-space: nowrap;
+        
+    }
+
+    .overlay-text1 {
+        font-size: 1.3rem;
+    }
+
+    .countdown-box {
+        width: 75px;
+       
+        padding: 8px;
+    }
+
+    .bg-vid {
+        height: 100%;
+    }
+    .countdown-container{
+        flex-wrap: nowrap;
+    }
+}
+
+@media (max-width: 480px) {
+    .overlay-text {
+        font-size: 1.3rem;
+       
+        white-space: nowrap;
+        
+    }
+
+    .overlay-text1 {
+        font-size: 1.1rem;
+    }
+
+    .overlay-text2 .nav-buttons {
+        font-size: 14px;
+        padding: 8px 14px;
+    }
+
+    .countdown-box {
+        width: 70px;
+        
+        padding: 6px;
+        
+    }
+
+    .countdown-container{
+        flex-wrap: nowrap;
+    }
+}
+
+@media (max-width: 390px) {
+    .overlay-text {
+        font-size: 1.3rem;
+        
+        white-space: nowrap;
+        
+        
+    }
+
+    .overlay-text1 {
+        font-size: 1rem;
+    }
+
+    .overlay-text2 .nav-buttons {
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+
+    .countdown-box {
+        width: 75px;
+       
+        padding: 5px;
+    }
+
+    .countdown-container{
+        flex-wrap: nowrap;
+    }
+}
+
+
+/* 🔹 General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* 🔹 Info Section */
+.info-section1 {
+    text-align: center;
+    padding: 50px 20px;
+    
+    width: 100%;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background: linear-gradient(to right, #ebb7d1, #b18bd9, #84b3c7); 
+}
+
+.info-section1 .ai-description {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2a046a;
+    margin-bottom: 15px;
+}
+
+.info-section1 p {
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: center;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* 🔹 WHO SHOULD ATTEND Section */
+.container {
+    text-align: center;
+    padding: 60px 20px;
+    background: #e1e3f7;
+    width: 100%;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background: linear-gradient(to right, #a76787, #8663ab, #608899); 
+}
+
+.container h2 {
+    font-size: 28px;
+    color: #2a046a;
+    margin-bottom: 30px;
+}
+
+/* Grid Layout */
+.grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 450px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    background: linear-gradient(to right, #ebb7d1, #b18bd9, #84b3c7); 
+}
+
+.card img {
+    width: 80px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2a046a;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* 🔹 WHY ATTEND Section */
+.attend {
+    text-align: center;
+    padding: 50px 20px;
+    background: #ffffff;
+    width: 100%;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background: linear-gradient(to right, #ebb7d1, #b18bd9, #84b3c7); 
+}
+
+.attend .whyAttend {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2a046a;
+    margin-bottom: 20px;
+}
+
+.attend p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* 🔹 Responsive Design */
+@media (max-width: 1024px) {
+    .info-section1,
+    .container,
+    .attend {
+        padding: 40px 15px;
+    }
+
+    .info-section1 .ai-description,
+    .container h2,
+    .attend .whyAttend {
+        font-size: 26px;
+    }
+
+    .info-section1 p,
+    .attend p {
+        font-size: 17px;
+    }
+
+    .grid {
+        gap: 15px;
+    }
+
+    .card {
+        width: 220px;
+    }
+
+    .card p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .info-section1,
+    .container,
+    .attend {
+        padding: 30px 10px;
+    }
+
+    .info-section1 .ai-description,
+    .container h2,
+    .attend .whyAttend {
+        font-size: 24px;
+    }
+
+    .info-section1 p,
+    .attend p {
+        font-size: 16px;
+    }
+
+    .grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 80%;
+    }
+}
+
+@media (max-width: 480px) {
+    .info-section1 .ai-description,
+    .container h2,
+    .attend .whyAttend {
+        font-size: 22px;
+    }
+   .info-section1{
+    top:5%
+   }
+    .info-section1 p,
+    .attend p {
+        font-size: 15px;
+    }
+
+    .card {
+        width: 90%;
+    }
+}
+
+@media (max-width: 360px) {
+    .info-section1 .ai-description,
+    .container h2,
+    .attend .whyAttend {
+        font-size: 20px;
+    }
+    .info-section1{
+        top:5%
+       }
+
+       
+    .info-section1 p,
+    .attend p {
+        font-size: 14px;
+    }
+
+    .card {
+        width: 95%;
+    }
+}
+
+/* 🔹 General Styles */
+.tickets {
+    text-align: center;
+    padding: 50px 20px;
+    background: #d5d5f8;
+    width: 100%;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background: linear-gradient(to right, #a76787, #8663ab, #608899); 
+}
+
+.tickets h1 {
+    color: #2a046a;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.tickets h2 {
+    color: #333;
+    font-size: 20px;
+    max-width: 800px;
+    margin: 0 auto 30px;
+    line-height: 1.5;
+}
+
+/* 🔹 Ticket Cards Grid */
+.card2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* 🔹 Individual Ticket Card */
+.pass {
+    background: #b8bfe3;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: linear-gradient(to right, #ebb7d1, #b18bd9, #84b3c7); 
+}
+
+.pass:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* 🔹 Ticket Titles */
+.pass h1 {
+    font-size: 22px;
+    color: #2a046a;
+    margin-bottom: 10px;
+}
+
+/* 🔹 Price */
+.pass h3 {
+    font-size: 20px;
+    color: #28a745;
+    margin-bottom: 10px;
+}
+
+/* 🔹 Features List */
+.pass h5 {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.5;
+    text-align: left;
+    margin: 15px 0;
+}
+
+/* 🔹 CTA Button */
+.pass p a {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background: #2a046a;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.pass p a:hover {
+    background: #1b034c;
+}
+
+/* 🔹 Responsive Design */
+@media (max-width: 1024px) {
+    .tickets {
+        padding: 40px 15px;
+    }
+
+    .tickets h1 {
+        font-size: 28px;
+    }
+
+    .tickets h2 {
+        font-size: 18px;
+    }
+
+    .card2 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .tickets {
+        padding: 30px 10px;
+    }
+
+    .tickets h1 {
+        font-size: 26px;
+    }
+
+    .tickets h2 {
+        font-size: 17px;
+    }
+
+    .card2 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pass {
+        padding: 20px;
+    }
+
+    .pass h1 {
+        font-size: 20px;
+    }
+
+    .pass h3 {
+        font-size: 18px;
+    }
+
+    .pass h5 {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .tickets h1 {
+        font-size: 24px;
+    }
+
+    .tickets h2 {
+        font-size: 16px;
+    }
+
+    .card2 {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .pass {
+        width: 90%;
+        margin: auto;
+    }
+}
+
+@media (max-width: 360px) {
+    .tickets h1 {
+        font-size: 22px;
+    }
+
+    .tickets h2 {
+        font-size: 14px;
+    }
+
+    .pass h1 {
+        font-size: 18px;
+    }
+
+    .pass h3 {
+        font-size: 16px;
+    }
+
+    .pass h5 {
+        font-size: 14px;
+    }
+}
+
+
+/* 🔹 Location Section */
+/* 🔹 Location Heading */
+.loc {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #2a046a;
+    
+    background: linear-gradient(to right, #ebb7d1, #b18bd9, #84b3c7); 
+}
+
+/* 🔹 Layout for Large Screens */
+
+
+/* 🔹 Responsive Design */
+@media (max-width: 768px) {
+    section img,
+    .box,
+    iframe {
+        width: 100%;
+    }
+    /* 🔹 Centering the Content */
+section {
+    display: flex;
+    flex-direction: column; /* Stacks items on small screens */
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+/* 🔹 Image Styling */
+section img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* 🔹 Address Box Styling */
+.box {
+    width: 100%;
+    max-width: 900px;
+    background: #e6e6fa;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    color: #2a046a;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* 🔹 Google Maps Styling */
+iframe {
+    width: 100%;
+    max-width: 500px;
+    height: 350px;
+    border-radius: 10px;
+}
+
+
+
+}
+
+
+
+
+
+/* Base styles */
+nav.mobile-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  /* Hide menu by default on mobile */
+  #menu-toggle ~ nav {
+    display: none;
+  }
+  
+  /* Show menu when checkbox is checked */
+  #menu-toggle:checked ~ nav {
+    display: block;
+  }
+  
+  /* Hamburger menu styles */
+  .menu {
+    display: block;
+    width: 40px;
+    cursor: pointer;
+    margin-left: auto;
+    padding: 10px;
+    padding-left: 10px;
+  }
+  
+  .menu-line {
+    height: 7px;
+    width: 20px;
+    background: #333;
+    background: linear-gradient(to right, #ebb7d1, #b18bd9, #84b3c7); 
+    margin: 5px 0;
+  }
+  
+  /* Responsive behavior */
+  @media (min-width: 768px) {
+    #menu-toggle,
+    .menu {
+      display: none;
+    }
+  
+    nav.mobile-nav {
+      display: flex !important;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+    }
+  
+    nav.mobile-nav ul {
+      display: flex;
+      gap: 20px;
+    }
+  
+    nav.mobile-nav .dropdown {
+      display: none;
+      position: absolute;
+      background: white;
+      list-style: none;
+      padding: 10px;
+    }
+  
+    nav.mobile-nav li:hover .dropdown {
+      display: block;
+    }
+  }
+  
+
+
+  .footer {
+    background-color: #111;
+    color: #fff;
+    padding: 40px 20px 20px;
+    font-family: 'Arial', sans-serif;
+  }
+  
+  .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #333;
+  }
+  
+  .footer-about
+   {
+    width: 900px;
+  }
+  
+  .footer h2 {
+    margin-bottom: 15px;
+    font-size: 18px;
+  }
+  
+  .footer p {
+    line-height: 1.6;
+    font-size: 14px;
+    color: #ccc;
+  }
+  
+  .footer-contact p {
+    margin: 5px 0;
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    color: #aaa;
+  }
+  
+  .footer-links {
+    margin-top: 10px;
+  }
+  
+  .footer-links a {
+    color: #bbb;
+    text-decoration: none;
+    margin: 0 5px;
+  }
+  
+  .footer-links a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .footer-container {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .footer-about,
+    .footer-contact {
+      width: 100%;
+    }
+  
+    .footer-links {
+      text-align: center;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .footer-container {
+      flex-direction: column;
+      align-items: flex-start;
+      padding-left: 10px;
+      padding-right: 10px;
+    }
+}
+

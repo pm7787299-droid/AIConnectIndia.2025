@@ -1,0 +1,1 @@
+"# AIConnectIndia2025"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/aiconnectindia-pixel/AIConnectIndia2025.gitgit push -u origin main

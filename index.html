@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AICONNECTINDIA2025</title>
+    <link rel="icon" href="img/ailogo.png">
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        body {
+          font-family: Arial, sans-serif;
+          margin: 0;
+          padding: 40px 20px;
+          background: linear-gradient(to right, #ebb7d1, #b18bd9, #84b3c7);
+          background: linear-gradient(to right, #ebb7d1, #b18bd9, #84b3c7); 
+          
+        }
+    
+        h1 {
+          text-align: center;
+          font-size: 2.5rem;
+          margin-bottom: 40px;
+          color: #333;
+        }
+    
+        .container {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 40px;
+        }
+    
+        .column {
+          flex: 1 1 300px;
+          max-width: 500px;
+          
+          background: linear-gradient(to right, #ebb7d1, #b18bd9, #84b3c7);
+          border-radius: 12px;
+          box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+          padding: 30px;
+        }
+    
+        .column h2 {
+          font-size: 1.5rem;
+          margin-bottom: 20px;
+          color: #27055e;
+          border-bottom: 2px solid #27055e;
+          padding-bottom: 10px;
+        }
+    
+        .column ul {
+          list-style-type: none;
+          padding-left: 0;
+        }
+    
+        .column ul li {
+          margin-bottom: 12px;
+          font-size: 1rem;
+          color: #333;
+          font-weight: bold;
+        }
+    
+        @media (max-width: 768px) {
+          .container {
+            flex-direction: column;
+            align-items: stretch;
+          }
+        }
+
+
+        .section {
+      margin-top: 45px;
+      text-align: center;
+    }
+
+    .section h2 {
+      font-size: 2.5rem;
+      margin-bottom: 40px;
+      color: rgb(60, 8, 145);
+      font-weight: bold;
+    }
+    .section h3 {
+      font-size: 2.5rem;
+      margin-bottom: 40px;
+      color: rgb(23, 3, 56);
+      font-weight: bold;
+    }
+
+    .speakers-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .speaker-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .speaker-card img {
+      width: 130px;
+      height: 130px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #00d5ff;
+      margin-bottom: 15px;
+    }
+
+    .speaker-card h3 {
+      margin: 5px 0;
+      font-size: 1rem;
+      font-weight: bold;
+    }
+
+    .speaker-card p {
+      font-size: 0.9rem;
+      color: #ccc;
+      color: rgb(60, 8, 145);
+      font-weight: bold;
+    }
+
+    @media (max-width: 600px) {
+      .section h2 {
+        font-size: 2rem;
+      }
+    }
+
+    /* Title Styling */
+#chief-guest-title {
+  text-align: center;
+  font-size: 2rem;
+  margin: 40px 0 20px;
+  font-weight: bold;
+}
+
+/* Scroll View Container */
+#chief-guest-grid {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 10px 20px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Hide scrollbar (optional, for aesthetic) */
+#chief-guest-grid::-webkit-scrollbar {
+  display: none;
+}
+
+/* Individual Scrollable Cards */
+#palanivel-card,
+#vanitha-card,
+#uma-card,
+#senthilrajan-card,
+#nalli-card {
+  min-width: 330px;
+  flex: 0 0 auto;
+  background-color: #f8f8f8;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  scroll-snap-align: start;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#palanivel-card:hover,
+#vanitha-card:hover,
+#uma-card:hover,
+#senthilrajan-card:hover,
+#nalli-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+#palanivel-card img,
+#vanitha-card img,
+#uma-card img,
+#senthilrajan-card img,
+#nalli-card img {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+/* Text Styling */
+#palanivel-card p,
+#vanitha-card p,
+#uma-card p,
+#senthilrajan-card p,
+#nalli-card p {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: #333;
+}
+
+body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    .about-contact-section {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      gap: 40px;
+      padding: 50px;
+      background: linear-gradient(to right, #f7c6d4, #c79bd9, #9dbada);
+      color: #222;
+      flex-wrap: wrap;
+    }
+
+    .about, .contact {
+      flex: 1 1 45%;
+    }
+
+    .about h2, .contact h2 {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #333;
+      padding-bottom: 8px;
+      text-transform: uppercase;
+    }
+
+    .about p, .contact p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .contact p strong {
+      color: #000;
+    }
+
+    @media (max-width: 768px) {
+      .about-contact-section {
+        flex-direction: column;
+        padding: 30px 20px;
+      }
+
+      .about, .contact {
+        flex: 1 1 100%;
+      }
+    }
+
+
+    .about-contact-section {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+  background: linear-gradient(to right, #f8cdda, #a18cd1);
+  color: #1f1f1f;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.about-contact-section .about,
+.about-contact-section .contact {
+  width: 45%;
+}
+
+.about-contact-section h2 {
+  font-weight: bold;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.about-contact-section hr {
+  border: none;
+  height: 2px;
+  background-color: #333;
+  margin-bottom: 20px;
+}
+
+.about-contact-section p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+    
+      </style>
+<!--
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+     
+    color: #333;
+  }
+  .containers {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+  }
+  h1, h2 {
+    color: #03263f;
+  }
+  .cards1 {
+    display: grid;
+    
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+  }
+  .cards1 {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+gap: 30px; /* Increased from 20px */
+}
+
+
+  .card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 20px;
+    display: flex;
+    width: 550px;
+    height: 320px;
+    background: linear-gradient(to right, #fab8d9, #b18bd9, #a9def5);
+    font-weight: bold;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-left: 50px;
+  }
+
+  .card1 {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 20px;
+    display: flex;
+    width: 500px;
+    height: 300px;
+    font-weight: bold;
+    background: linear-gradient(to right, #ebb7d1, #b18bd9, #84b3c7);
+    background: linear-gradient(to right, #fab8d9, #b18bd9, #a9def5);
+    flex-direction: column;
+    justify-content: space-between;
+    margin-left: 50px;
+  }
+  .card h3 {
+    margin-top: 0;
+    color: #0f0f0f;
+  }
+  .card ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+  }
+  .card ul li {
+    margin-bottom: 8px;
+  }
+  .card1 h3 {
+    margin-top: 0;
+    color: #171717;
+  }
+  .card1 ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+  }
+  .card1 ul li {
+    margin-bottom: 8px;
+  }
+  .card4 {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 20px;
+    display: flex;
+    width: 500px;
+    height: 130px;
+    font-weight: bold;
+    background: linear-gradient(to right, #ebb7d1, #b18bd9, #84b3c7);
+    background: linear-gradient(to right, #fab8d9, #b18bd9, #a9def5);
+    flex-direction: column;
+    justify-content: space-between;
+    margin-left: 50px;
+  }
+  .card4 h3 {
+    margin-top: 0;
+    color: #181818;
+  }
+  .card4 ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+  }
+  .card4 ul li {
+    margin-bottom: 8px;
+  }
+  .buy-btn {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    align-self: flex-start;
+  }
+  .buy-btn:hover {
+    background-color: #0056b3;
+  }
+  .footer {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #ccc;
+  }
+
+  .part{
+    margin-top: 20px;
+    display: inline-block;
+    text-align: left;
+  }
+
+  .partners{
+    background: linear-gradient(to right, #f7c6d4, #c79bd9, #9dbada);
+    text-align: center;
+    font-size: 1rem;
+  }
+</style>
+-->
+</head>
+<body>
+
+  <header>
+    
+    <a href="#" class="logo">
+      <img src="img/ailogo.png" alt="Logo" height="70px" width="170px">
+      
+    </a>
+
+ 
+    <input type="checkbox" id="menu-toggle" hidden>
+
+   
+    <label for="menu-toggle" class="menu">
+        <div class="menu-line"></div>
+        <div class="menu-line"></div>
+        <div class="menu-line"></div>
+    </label>
+
+    
+    <nav class="mobile-nav">
+        <ul>
+            <li><a href="#">HOME</a></li>
+            <li>
+                <a href="#">PROGRAM &#8681;</a>
+                <ul class="dropdown">
+                    <li><a href="agenda.html">&nbsp;AGENDA</a></li>
+                    <li><a href="#chief-guest-title">SPEAKERS</a></li>
+                   
+                    <li><a href="#tic">TICKETS & PASSES</a></li>
+                    
+                </ul>
+            </li>
+            <li>
+                <a href="#">SPEAK &#8681;</a>
+                <ul class="dropdown">
+                    <li><a href="form2.html">REGISTER AS A SPEAKER</a></li>
+                    
+                </ul>
+            </li>
+            <li>
+                <a href="#">INFO &#8681;</a>
+                <ul class="dropdown">
+                    <li><a href="#locid">VENUE</a></li>
+                    <li><a href="#partnership">PARTNERS OF 2025</a></li>
+                    <li><a href="registers.html">SHOWCASE MY BRAND</a></li>
+                 
+                </ul>
+            </li>
+        </ul>
+
+        <div class="nav-buttons-container">
+            <a href="#tic" class="nav-buttons">REGISTER</a>
+            <a href="https://forms.gle/M3uyzkbUq3KtkWvj7" class="nav-buttons">EXHIBIT</a>
+        </div>
+    </nav>
+</header>
+
+
+    <script src="script.js"></script>
+
+    
+    <main>
+        <div class="bg">
+        <video autoplay muted loop id="bg-video" class="bg-vid">
+            <source src="vid/vid3.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+         
+
+        <p class="overlay-text"> 
+             FUTURE OF AI IN HEALTHCARE 
+           
+        </p>
+
+        <p class="overlay-text1"> 
+          TRENDS SHAPING THE FUTURE OF INNOVATION.
+<br>
+            CHENNAI TRADE CENTER <br>
+            
+            &nbsp;24th MAY, 2025 (SATURDAY) 
+
+           
+        </p>
+        
+        <div class="overlay-text2">
+            <a href="#tic" class="nav-buttons">REGISTER</a>
+            <a href="https://forms.gle/M3uyzkbUq3KtkWvj7" class="nav-buttons">EXHIBIT</a>
+        </div>
+
+        <div class="countdown-container">
+            <div class="countdown-box">
+                <span id="days">0</span>
+                <p>Days</p>
+            </div>
+            <div class="countdown-box">
+                <span id="hours">0</span>
+                <p>Hours</p>
+            </div>
+            <div class="countdown-box">
+                <span id="minutes">0</span>
+                <p>Minutes</p>
+            </div>
+            <div class="countdown-box">
+                <span id="seconds">0</span>
+                <p>Seconds</p>
+            </div>
+        </div>
+    </div>
+
+  <!--   <div class="info-section1">
+        <p class="ai-description">
+            What is AIConnect India 2025?
+        </p>
+        <p>&nbsp; &nbsp; &nbsp; AIConnect India 2025 is a flagship conference and expo designed for tech innovators, developers, and industry leaders who are shaping the future of Artificial Intelligence. Whether you're integrating AI into your products or building cutting-edge AI technologies, this event is your platform to connect, learn, and grow.</p>
+    </div>
+   
+
+   <div class="info-section2">
+        <p class="ai-description">
+            What is AI DevConf?
+        </p >
+        AI DevConf is a premier conference and expo tailored for tech professionals and developers looking to stay ahead by either leveraging AI in their work or contributing to the advancement of AI technologies.
+    </div>
+</main>
+-->
+
+
+
+  <div class="container">
+    <div class="column">
+      <h1>CONFERENCE TRACKS</h1>
+      <ul>
+        <li>&#8900; &nbsp;AI Challenges & Innovation</li>
+        <li>&#8900;&nbsp;Debate for AI Technologies</li>
+        <li>&#8900;&nbsp;AI Ethics, Data Privacy and Regulations</li>
+        <li>&#8900;&nbsp;AI Innovations in Healthcare Startups</li>
+        <li>&#8900;&nbsp;How Deeply AI is Transforming in Healthcare Sector</li>
+        <li>&#8900;&nbsp;AI for Diagnostics and Early Detection</li>
+        <li>&#8900;&nbsp;AI in Hospitals and Clinical Decision Support</li>
+        <li>&#8900;&nbsp;AI in Tuberculosis Detection</li>
+      </ul>
+    </div>
+    
+   <!-- <div class="column">
+     
+      <ul>
+       <li>&#8900;AI Challenges & Innovation</li>
+        <li>&#8900;Debate for AI Technologies</li>
+        <li>&#8900;AI Ethics, Data Privacy and Regulations</li>
+        <li>&#8900;AI Innovations in Healthcare Startups</li>
+        <li>&#8900;How Deeply AI is Transforming in Healthcare Sector</li>
+        <li>&#8900;AI for Diagnostics and Early Detection</li>
+        <li>&#8900;AI in Hospitals and Clinical Decision Support</li>
+      </ul>
+    </div>-->
+  </div>
+
+<div class="container">
+<h2>WHO SHOULD ATTEND?</h2>
+<div class="grid">
+    <div class="card">
+        <img src="img/classmates.png" alt="Students">
+        <p>Engineering Students</p>
+    </div>
+    <div class="card">
+        <img src="img/professionals.png" alt="Developers">
+        <p>Healthcare Professionals</p>
+    </div>
+    <div class="card">
+        <img src="img/gradient-ai-alignment-illustration.png" alt="Developers">
+        <p>AI Technology Experts</p>
+    </div>
+   
+    <div class="card">
+        <img src="img/img3.jpg" alt="Developers" height="550px" width="550px">
+        <p>NGOs and Healthcare organization</p>
+    </div>
+    <div class="card">
+      <img src="img/pic.jpg" alt="Policymakers and government representatives">
+      <p>Policymakers and government representatives</p>
+      </div>
+    <div class="card">
+        <img src="img/pic.jpg" alt="Entrepreneurs and business leaders">
+        <p>Entrepreneurs and business leaders</p>
+    </div>
+    <div class="card">
+        <img src="img/pic1.jpg" alt="Startups and Industry expert">
+        <p>Startups and Industry experts</p>
+    </div>
+    
+</div>
+</div>
+
+<div class="attend">
+<p class="whyAttend">WHY ATTEND?</p>
+<p>
+    
+
+If you don’t want to fall behind and want to stay ahead with the latest AI-powered innovations in healthcare, this conference is a must-attend. Explore cutting-edge AI applications transforming medical diagnostics, patient care, drug discovery, and healthcare automation.
+
+Learn how you can contribute to revolutionary AI frameworks that are reshaping healthcare, just like ChatGPT and DeepSeek have transformed AI. Meet leading experts, researchers, and industry pioneers, gain valuable insights, and stay in control of the future of AI in healthcare—for yourself, your organization, and the patients you serve.
+</p>
+</div>
+
+<div>
+    <h2 id="chief-guest-title">CHIEF GUEST</h2>
+    <div id="chief-guest-grid">
+  
+      <div id="palanivel-card">
+        <img src="img/chief.jpg" alt="Palanivel Thiaga Rajan">
+        <p><strong>Mr. Palanivel Thiaga Rajan</strong><br>Information Technology Minister</p>
+      </div>
+
+      <div id="nalli-card">
+        <img src="img/s1.jpg" alt="Nalli Kuppuswami Chetti">
+        <p><strong>Justice Dr.G.Jaichandran</strong><br>MADRAS High Court Judge</p>
+      </div>
+  
+      <div id="vanitha-card">
+        <img src="img/s3.jpg" alt="Vanitha Venugopal">
+        <p><strong>Dr. Soumya Swaminathan</strong><br>Chief Scientist at the World
+          Health Organisation</p>
+      </div>
+  
+      
+      <div id="senthilrajan-card">
+        <img src="img/chief2.jpg" alt="Dr. A. Senthilrajan">
+        <p><strong>Dr. A. Senthilrajan</strong><br>Alagappa University-Registrar</p>
+      </div>
+  
+     
+      
+  
+    </div>
+  </div>
+  
+  
+<div class="section">
+    <h2>SPEAKERS</h2>
+    <div class="speakers-grid">
+
+      
+      <div class="speaker-card">
+        <img src="img/s6.jpg" alt="Speaker">
+        <h3>Mr. Sridhar Vembu</h3>
+        <p>CEO of Zoho</p>
+      </div>
+
+     
+      <div class="speaker-card">
+        <img src="img/chief1.jpg" alt="Speaker">
+        <h3>Ms. Vanitha Venugopal </h3>
+        <p>CEO of Tamil Nadu Technology Hub</p>
+      </div>
+
+
+      <div class="speaker-card">
+        <img src="img/s.jpg" alt="Speaker">
+        <h3>Dr. Shashi Buluswar</h3>
+        <p>CEO,Institute for Transformative
+          Technologies(AI- driven public healthsolution)</p>
+      </div>
+
+
+      <div class="speaker-card">
+        <img src="img/s5.jpg" alt="Speaker">
+        <h3>Dr. Ramesh &amp; Mr. Sunil</h3>
+        <p>Founders of Wadhwani AI</p>
+      </div>
+
+
+      <div class="speaker-card">
+        <img src="img/s8.jpg" alt="Speaker">
+        <h3>Sh. Praveen P Nair</h3>
+        <p> IAS</p>
+      </div>
+      <div class="speaker-card">
+        <img src="img/s17.jpg" alt="Speaker">
+        <h3>Mr. sivarajah Ramanathan</h3>
+        <p>Chief Executive Officer Startup TN</p>
+      </div>
+
+
+      <div class="speaker-card">
+        <img src="img/s4.jpg" alt="Speaker">
+        <h3>Mr. Anand Rangarajan</h3>
+        <p>VP, Engineering and Google Bangalore Site Lead</p>
+      </div>
+
+     
+      <div class="speaker-card">
+        <img src="img/s14.jpg" alt="Speaker">
+        <h3>Dr. Preetha Reddy</h3>
+        <p>Executive Vice Chairperson Apollo</p>
+      </div>
+  
+      <div class="speaker-card">
+        <img src="img/s10.jpg" alt="Speaker">
+        <h3>Dr. Prashant Warier</h3>
+        <p>CEO of Quare.ai</p>
+      </div>
+
+      <div class="speaker-card">
+        <img src="img/ss.jpg" alt="Speaker">
+        <h3>Dr. Venkat padmanabhan</h3>
+        <p>Deputy Managing Director, Microsoft
+          research India</p>
+      </div>
+  
+      <div class="speaker-card">
+        <img src="img/s12.jpg" alt="Speaker">
+        <h3>Dr. Sandeep Dewan</h3>
+        <p>Director of Fortis Healthcare</p>
+      </div>
+
+  <div class="speaker-card">
+        <img src="img/chief3.jpg" alt="Speaker">
+        <h3>Dr. Nalli Kuppuswami Chetti</h3>
+        <p>Chair, Nalli Silk Sarees
+          (Textiles, retail)</p>
+      </div>
+
+    <!-- <div class="speaker-card">
+        <img src="img/s7.jpg" alt="Speaker">
+        <h3>Dr. Republica Sridhar</h3>
+        <p>RMD Nursing Home</p>
+      </div>
+    -->
+
+     
+      <div class="speaker-card">
+        <img src="img/s16.jpg" alt="Speaker">
+        <h3>Dr. Aravindan Selvaraj</h3>
+        <p>Executive Director, Kauvery Hospital</p>
+      </div>
+      <div class="speaker-card">
+        <img src="img/s13.jpg" alt="Speaker">
+        <h3>Mr. Girish Raghavan</h3>
+        <p>Vice President of GE Healthcare</p>
+      </div>
+  
+     
+      <div class="speaker-card">
+        <img src="img/s15.jpg" alt="Speaker">
+        <h3>Mr. Nitin Kumar</h3>
+        <p>Vice President of Healthcare at TCS</p>
+      </div>
+      <div class="speaker-card">
+        <img src="img/uma.jpg" alt="Speaker">
+        <h3>Mrs. Uma Maheshwari</h3>
+        <p>TN-Rise Women Startup Council</p>
+      </div>
+      
+    </div>
+  </div>
+
+  
+  
+
+<div class="section">
+    <div class="speakers-grid">
+  
+     
+    
+  
+      
+     
+  
+      
+
+    </div>
+  </div>
+  
+
+  <div class="partners" id="partnership">
+    <center>
+    <h2>PARTNERS OF 2025</h2>
+    <img src="img/gcare.png" ><br>
+    
+    <img src="img/finstein.png" height="170px"><br>
+    <img src="img/RMD.png" height="170px">
+  </center>
+    
+    
+    
+<!--
+  </div>
+  <div class="containers">
+    <h1>Sponsorship & Exhibition Opportunities</h1>
+
+    <h2>Sponsorship Opportunities</h2>
+    <div class="cards1">
+      <div class="card">
+        <h3>Platinum Sponsor - ₹10,00,000</h3>
+        <ul>
+          <li>Logo on all promotional materials, website, and event banners</li>
+          <li>Premium exhibition booth (3m x 3m)</li>
+          <li>15-minute keynote speaking opportunity</li>
+          <li>Full-page advertisement in the conference brochure</li>
+          <li>Complimentary passes for 5 delegates</li>
+          <li>Social media promotions and press mentions</li>
+        </ul>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+      <div class="card">
+        <h3>Gold Sponsor - ₹7,00,000</h3>
+        <ul>
+          <li>Logo on select promotional materials and event website</li>
+          <li>Standard exhibition booth (3m x 3m)</li>
+          <li>Half-page advertisement in the conference brochure</li>
+          <li>Complimentary passes for 3 delegates</li>
+          <li>Social media promotions</li>
+        </ul>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+      <div class="card">
+        <h3>Silver Sponsor - ₹4,00,000</h3>
+        <ul>
+          <li>Logo on event website and banners</li>
+          <li>Exhibition booth (2m x 2m)</li>
+          <li>Mention in the conference brochure</li>
+          <li>Complimentary passes for 2 delegates</li>
+          <li>Social media mention</li>
+        </ul>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+      <div class="card">
+        <h3>Associate Sponsor - ₹2,00,000</h3>
+        <ul>
+          <li>Logo on event website</li>
+          <li>Mention in the conference brochure</li>
+          <li>Complimentary pass for 1 delegate</li>
+        </ul>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+    </div>
+
+    <h2 style="margin-top: 40px;">Exhibition Opportunities</h2>
+    <div class="cards1">
+      <div class="card1">
+        <h3>Premium Exhibitor - ₹2,50,000</h3>
+        <ul>
+          <li>Exhibition booth (3m x 3m)</li>
+          <li>Company logo on event website</li>
+          <li>Inclusion in the exhibitor directory</li>
+          <li>Complimentary pass for 2 delegates</li>
+        </ul>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+      <div class="card1">
+        <h3>Standard Exhibitor - ₹1,50,000</h3>
+        <ul>
+          <li>Exhibition booth (2m x 2m)</li>
+          <li>Inclusion in the exhibitor directory</li>
+          <li>Complimentary pass for 1 delegate</li>
+        </ul>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+      <div class="card1">
+        <h3>Startup Pavilion - ₹75,000</h3>
+        <ul>
+          <li>Table space in the Startup Pavilion</li>
+          <li>Inclusion in the exhibitor directory</li>
+          <li>Networking opportunities with investors and industry leaders</li>
+        </ul>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+    </div>
+
+    <h2 style="margin-top: 40px;">Advertising Opportunities</h2>
+    <div class="cards1">
+      <div class="card4">
+        <h3>Full-Page Ad in Brochure - ₹1,00,000</h3>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+      <div class="card4">
+        <h3>Half-Page Ad in Brochure - ₹50,000</h3>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+      <div class="card4">
+        <h3>Conference Bag Branding - ₹2,00,000</h3>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+      <div class="card4">
+        <h3>Lanyard Branding - ₹1,50,000</h3>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+    </div>
+
+   
+  </div>
+
+-->
+
+
+<div id="tic" class="tickets">
+    <h1>TICKETS & PASSES</h1>
+
+   
+
+    <div class="card2">
+          <div class="pass">
+            <h1>EXPO PASS</h1>
+            <h3>Free!</h3>
+            <h5>&#10003; Access to Expo <br>
+              &#10003; Access to Keynotes <br>
+              &#10003; Access to Succeeding with AI track on the event day</h5>
+                <p><a href="regcat.html">Avail Now</a></p>
+          </div>
+
+          <div class="pass">
+            <h1>SILVER PASS</h1>
+            <h3>₹999</h3>
+            <h5>&#10003; Access to Expo <br>
+              &#10003; Access to Keynote Sessions<br>
+              &#10003; Access to all Conference Tracks<br>
+              &#10003; 10% Discount on Workshops & Master-classes
+              </h5>
+                <p><a href="">Buy Now</a></p>
+          </div>
+
+          <div class="pass">
+            <h1>GOlD PASS</h1>
+            <h3>₹1999</h3>
+            <h5>&#10003; Access to Expo <br>
+              &#10003;  Access to Keynote Sessions<br>
+              &#10003; Access to ALL Conference Tracks<br>
+              &#10003; Issue of Certificate of Attendance<br>
+              &#10003; 25% Discount on Workshops and Master-classes</h5>
+                <p><a href="">Buy Now</a></p>
+          </div>
+
+          <div class="pass">
+            <h1>PLATINUM PASS</h1>
+            <h3>₹3999</h3>
+            <h5>&#10003; Access to Expo <br>
+              &#10003;  Access to Keynote Sessions <br>
+              &#10003; Access to ALL Conference Tracks<br>
+              &#10003;Issue of Certificate of Attendance<br>
+              &#10003;33% Discount on Workshops and Master-classes<br>
+              &#10003; Access to Video Recordings of All Conference Sessions<br>
+              </h5>
+                <p><a href="">Buy Now</a></p>
+          </div>
+
+    </div>
+    <br>
+    <h4>BOOK YOUR SEAT NOW!</h4>
+    <p >The Tech Tracks have limited seats. So, if you plan to go for Silver Pass or higher, we suggest you book them as soon as possible--preferably now.</p>
+    <h4>ZERO CANCELLATION FEE</h4>
+    <p>100% Money-back Guarantee: If you cancel your ticket before 24th of May, 2025--we will refund your full money back. </p>
+</div>
+
+<h1 id="locid" class="loc" style="display: flex; justify-content: center; align-items: stretch; gap: 20px; padding: 40px;  background: linear-gradient(to right, #ebb7d1, #b18bd9, #84b3c7);"> Our Location</h1>
+<section style="display: flex; justify-content: center; align-items: stretch; gap: 20px; padding: 40px;  background: linear-gradient(to right, #ebb7d1, #b18bd9, #84b3c7);">
+    
+     
+
+    <div style="flex: 1; max-width: 500px; height: 350px; border-radius: 10px; overflow: hidden;">
+        <img src="img/map.png" alt="Map Image" style="width: 100%; height: 100%; object-fit: cover;">
+    </div>
+
+    
+    <div class="box" style="flex: 1; max-width: 500px; height: 350px; background-color: #e6e6fa; border-radius: 10px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px; box-sizing: border-box;">
+        <p style="color: #26005c; font-weight: bold; font-size: 18px;">
+            CTC Complex, Mount Poonamallee Road,<br>
+            Nandambakkam Kudiyiruppu, Chennai - 600089
+        </p>
+    </div>
+
+    <div style="flex: 1; max-width: 500px; height: 350px; border-radius: 10px; overflow: hidden;">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d3887.329156359297!2d80.18861752484216!3d13.014698837304639!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sCTC%20Complex%2C%20Mount%20Poonamallee%20Road%2C%20Nandambakkam%20Kudiyiruppu%2C%20Chennai%20-%20600089%20!5e0!3m2!1sen!2sin!4v1742533343304!5m2!1sen!2sin"
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h2>ABOUT AICONNECTINDIA2025</h2>
+      <p>
+        AIConnectIndia 2025 is a landmark conference dedicated to exploring the future of Artificial Intelligence in Healthcare.
+        Organized by <strong>Open Source For You</strong> magazine in partnership with India’s AI and healthcare ecosystem, this
+        event brings together healthcare professionals, AI innovators, industry leaders, researchers, and policymakers on a common platform.
+      </p>
+    </div>
+
+    <div class="footer-contact">
+      <h2>CONTACT US</h2>
+      <p><strong>Email:</strong> Info@mrtech.co.in</p>
+      <p><strong>Phone:</strong> +91-9042545258</p>
+    </div>
+  </div>
+
+ 
+
+<div class="footer-bottom">
+
+    <p>© Copyright 2025 aiconnectindia2025.vercel.app</p>
+    <div class="footer-links">
+      <a href="tac.html">Terms and Conditions</a> |
+      <a href="policy.html">Privacy Policy</a> |
+      <a href="aboutUs.html">About Us</a> |
+      <a href="Contact Us.html">Contact Us</a> 
+    
+    </div>
+  </div>
+
+
+</footer>
+
+</main>
+</body>
+
+</html>
+
+    
